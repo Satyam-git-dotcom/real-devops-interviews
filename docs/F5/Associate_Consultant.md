@@ -30,7 +30,7 @@ Candidate profile: Associate Consultant.
 
 - There is db I made same entry(Name, Location) through PUT method twice what will happen.
 - Why is PUT request called idempotency in nature. If I made another entry and name is same but location is differnet then what will db store.
-- What happens if I type <www.google.com> in the background.
+- What happens if I type `www.google.com` in the background.
 - What is SSL/TLS Handshake.
 
 15. What is DNS Resolution. Suppose I have new system with no cache what happens in the background.Step by step process.
