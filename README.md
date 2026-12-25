@@ -1,8 +1,16 @@
-# DevOps & SRE Interview Questions
+# Real DevOps Interviews
+
+[![Docs](https://github.com/mchittineni/real-devops-interviews/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/mchittineni/real-devops-interviews/actions/workflows/docs.yml)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fmchittineni.github.io%2Freal-devops-interviews%2F&label=website)](https://mchittineni.github.io/real-devops-interviews/)
+[![Last commit](https://img.shields.io/github/last-commit/mchittineni/real-devops-interviews)](https://github.com/mchittineni/real-devops-interviews/commits/main)
+[![Contributors](https://img.shields.io/github/contributors/mchittineni/real-devops-interviews)](https://github.com/mchittineni/real-devops-interviews/graphs/contributors)
+[![Open issues](https://img.shields.io/github/issues/mchittineni/real-devops-interviews)](https://github.com/mchittineni/real-devops-interviews/issues)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
+[![Stars](https://img.shields.io/github/stars/mchittineni/real-devops-interviews?style=flat)](https://github.com/mchittineni/real-devops-interviews/stargazers)
 
 Real interview questions collected from people who actually sat through DevOps, SRE, and Cloud engineering interviews in 2025 and 2026. No paraphrasing, no "top 50 questions" filler — these are the exact questions candidates were asked, organized so you can look up a specific company or just browse broadly to prep.
 
-> **Browse it as a website:** <https://mchittineni.github.io/DevOps-Interview-Guide/>
+> **Browse it as a website:** <https://mchittineni.github.io/real-devops-interviews/>
 > — full-text search, a company directory, browse-by-topic, and dark mode. Built with MkDocs
 > Material and published automatically from `main`.
 
@@ -153,15 +161,15 @@ A [pull request template](.github/PULL_REQUEST_TEMPLATE.md) is filled in for you
 
 This project started as a fork of [litu54/DevOps-Interview-Guide](https://github.com/litu54/DevOps-Interview-Guide). Nearly all of the interviews were collected by that project and [its contributors](https://github.com/litu54/DevOps-Interview-Guide/graphs/contributors), and their commits are kept in this repo's history.
 
-It is now developed separately. What was added here:
+This is a separate project with its own issues and website. What was added here:
 
-- the [website](https://mchittineni.github.io/DevOps-Interview-Guide/), with search, company pages and topics
+- the [website](https://mchittineni.github.io/real-devops-interviews/), with search, company pages and topics
 - consistent frontmatter, titles and headings on every interview page
 - formatting and build checks on pull requests
 
-New interviews and corrections are welcome in either project. If you think an interview shouldn't be here, please [open an issue](https://github.com/mchittineni/DevOps-Interview-Guide/issues).
+New interviews and corrections are welcome in either project. If you think an interview shouldn't be here, please [open an issue](https://github.com/mchittineni/real-devops-interviews/issues).
 
-Neither project has a licence yet, so please ask before reusing the content elsewhere. [#35](https://github.com/mchittineni/DevOps-Interview-Guide/issues/35) tracks this.
+Neither project has a licence yet, so please ask before reusing the content elsewhere. [#30](https://github.com/mchittineni/real-devops-interviews/issues/30) tracks this.
 
 ## Support this
 

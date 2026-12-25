@@ -1,11 +1,11 @@
-site_name: DevOps & SRE Interview Questions
+site_name: Real DevOps Interviews
 site_description: >-
   Real interview questions from DevOps, SRE, and Cloud engineering interviews,
   recorded as they were asked and organised by company.
-site_url: https://mchittineni.github.io/DevOps-Interview-Guide/
+site_url: https://mchittineni.github.io/real-devops-interviews/
 
-repo_url: https://github.com/mchittineni/DevOps-Interview-Guide
-repo_name: mchittineni/DevOps-Interview-Guide
+repo_url: https://github.com/mchittineni/real-devops-interviews
+repo_name: mchittineni/real-devops-interviews
 edit_uri: edit/main/docs/
 copyright: >-
   Questions contributed by the community, recorded as asked. Based on
@@ -115,4 +115,4 @@ markdown_extensions:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/mchittineni/DevOps-Interview-Guide
+      link: https://github.com/mchittineni/real-devops-interviews
