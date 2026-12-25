@@ -50,3 +50,9 @@ Every page is tagged with the topics it actually covers. Pick one to see each in
 Sat an interview recently? Add it as a new page under the matching company folder in `docs/` and open
 a pull request. The [contributing guide](https://github.com/mchittineni/DevOps-Interview-Guide#contributing)
 covers the frontmatter and file naming. Formatting is checked automatically.
+
+## Credits
+
+Most of these interviews were collected by
+[litu54/DevOps-Interview-Guide](https://github.com/litu54/DevOps-Interview-Guide) and its contributors.
+This site started as a fork of that project and is now developed separately.
