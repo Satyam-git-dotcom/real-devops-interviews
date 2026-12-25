@@ -7,7 +7,9 @@ site_url: https://mchittineni.github.io/DevOps-Interview-Guide/
 repo_url: https://github.com/mchittineni/DevOps-Interview-Guide
 repo_name: mchittineni/DevOps-Interview-Guide
 edit_uri: edit/main/docs/
-copyright: Questions contributed by the community. Recorded as asked.
+copyright: >-
+  Questions contributed by the community, recorded as asked. Based on
+  <a href="https://github.com/litu54/DevOps-Interview-Guide">litu54/DevOps-Interview-Guide</a>.
 
 exclude_docs: |
   .obsidian/

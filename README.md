@@ -149,6 +149,20 @@ One rule can't auto-fix: `MD040` wants a language tag on every code fence. Use `
 
 A [pull request template](.github/PULL_REQUEST_TEMPLATE.md) is filled in for you when you open a PR. It asks for the company, role, and interview date, and has a short checklist covering the things that actually matter here: questions recorded as asked, no personal details about the interviewer, and the file in the right place.
 
+## Where this came from
+
+This project started as a fork of [litu54/DevOps-Interview-Guide](https://github.com/litu54/DevOps-Interview-Guide). Nearly all of the interviews were collected by that project and [its contributors](https://github.com/litu54/DevOps-Interview-Guide/graphs/contributors), and their commits are kept in this repo's history.
+
+It is now developed separately. What was added here:
+
+- the [website](https://mchittineni.github.io/DevOps-Interview-Guide/), with search, company pages and topics
+- consistent frontmatter, titles and headings on every interview page
+- formatting and build checks on pull requests
+
+New interviews and corrections are welcome in either project. If you think an interview shouldn't be here, please [open an issue](https://github.com/mchittineni/DevOps-Interview-Guide/issues).
+
+Neither project has a licence yet, so please ask before reusing the content elsewhere. [#35](https://github.com/mchittineni/DevOps-Interview-Guide/issues/35) tracks this.
+
 ## Support this
 
-This is maintained on personal time, and it only stays useful because people keep contributing their interview experiences. If it helped your prep, starring the repo is the simplest way to say thanks — it also makes the repo easier for the next person to find.
+If the guide helped you prepare, the best way to give back is to add your own interview. A star also helps other people find it.
